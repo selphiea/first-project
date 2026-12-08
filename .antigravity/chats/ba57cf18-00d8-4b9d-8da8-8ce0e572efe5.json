@@ -4,5 +4,18 @@
   "createdAt": "2026-12-08T09:31:17.553Z",
   "filename": "ba57cf18-00d8-4b9d-8da8-8ce0e572efe5.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "9f20dc7a-161a-4372-995c-7a214a5c0585",
+      "role": "user",
+      "content": "今後日本語のみで書いて",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-08T09:31:20.337Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
